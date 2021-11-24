@@ -28,17 +28,16 @@ To install the HCK-CI solution run `bash install.sh` as a root.
 ### Silent installation
 
 To install HCK-CI solution in silent mode:
-  1. define at least "REPOS_DIR", "ISO_PATH", "IMAGES_PATH", "WORKSPACE_PATH" environment variables
+  1. define at least "REPOS_DIR", "ISO_PATH", "IMAGES_PATH", "WORKSPACE_PATH" environment variables ([details](#supported-environment-variables))
   1. run `bash install.sh --silent` as a root.
 
 ### Installation for VirtIO-Win upstream CI (Jenkins agent)
 
-  1. reserve new machine at beaker (at least 12 CPU cores, 24G RAM)
-  1. ssh to reserved machine
+  1. ssh to a new machine (at least 12 CPU cores, 24G RAM)
   1. export AUTOHCK_DIR='/root/Prometheus/auto_hck'
   1. install HCK-CI solution
-  1. copy `.env`, `lib/config/*.crt`,  `lib/resultuploaders/dropbox.json` from `virtlab1009.lab.eng.rdu2.redhat.com`
-  1. copy OS images to IMAGES_PATH from `virtlab1009.lab.eng.rdu2.redhat.com`
+  1. copy `.env`, `lib/config/*.crt`,  `lib/resultuploaders/dropbox.json` from an existing agent
+  1. copy OS images to IMAGES_PATH from an existing agent
   1. *create jenkins node*
 
 ## Supported environment variables
