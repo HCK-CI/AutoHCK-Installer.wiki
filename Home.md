@@ -23,13 +23,13 @@ at your system, then do this before installation. Use the `docker login` command
 
 ## Installation
 
-To install the HCK-CI solution run `bash install.sh` as a root.
+To install the HCK-CI solution run `bash install.sh`.
 
 ### Silent installation
 
 To install HCK-CI solution in silent mode:
   1. define at least "REPOS_DIR", "ISO_PATH", "IMAGES_PATH", "WORKSPACE_PATH" environment variables ([details](#supported-environment-variables))
-  1. run `bash install.sh --silent` as a root.
+  1. run `bash install.sh --silent`.
 
 ### Installation for VirtIO-Win upstream CI (Jenkins agent)
 
