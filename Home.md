@@ -14,6 +14,7 @@ The installation process has been tested at the following OSes:
 Install the latest version of the following tools:
 
 1. docker - to run DHCP server tests
+2. jq
 
 ## Docker pre-configuration (optional)
 
