@@ -12,17 +12,17 @@ The installation process has been tested at the following OSes:
 ## Pre-requirements
 
 1. Install the latest version of jq.
-2. Add your user to `kvm` group: `sudo adduser $(id -un) kvm`
 
 ### Ubuntu 20.04 additional pre-requirements
 
-On Ubuntu 20.04 only the root can access `/dev/vhost-net` device. You must run
+1. Add your user to `kvm` group: `sudo adduser $(id -un) kvm`
+2. On Ubuntu 20.04 only the root can access `/dev/vhost-net` device. You must run
 HCK-CI as a root or add the udev rule to change `/dev/vhost-net` permission.
 
-Create `/etc/udev/rules.d/01-vhost-net-kvm.rules` file with the following content:
-```
-KERNEL=="vhost-net", GROUP="kvm", MODE="0660", OPTIONS+="static_node=vhost-net"
-```
+   Create `/etc/udev/rules.d/01-vhost-net-kvm.rules` file with the following content:
+   ```
+   KERNEL=="vhost-net", GROUP="kvm", MODE="0660", OPTIONS+="static_node=vhost-net"
+   ```
 
 ## Installation
 
