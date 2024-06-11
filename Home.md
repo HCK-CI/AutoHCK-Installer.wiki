@@ -6,8 +6,8 @@ This repository contains scripts to deploy the HCK-CI solution on a local server
 
 The installation process has been tested at the following OSes:
 
-1. Ubuntu 20.04
-2. Fedora 34-38
+1. Ubuntu 22.04
+2. Fedora 37-39
 
 ## Pre-requirements
 
@@ -60,17 +60,17 @@ To install HCK-CI solution in silent mode:
 ## Examples
 
 ```
-export REPOS_DIR='/root/HCK-CI/repos'
-export AUTOHCK_DIR='/root/AutoHCK'
+export REPOS_DIR='/home/<user>/HCK-CI/repos'
+export AUTOHCK_DIR='/home/<user>/AutoHCK'
 export HLK_SETUP_SCRIPTS_DIR='/data/HCK-CI/HLK-Setup-Scripts'
 bash install.sh
 ```
 
 ```
-export REPOS_DIR='/root/HCK-CI/repos'
-export ISO_PATH='/root/HCK-CI/iso'
-export IMAGES_PATH='/root/HCK-CI/images'
-export WORKSPACE_PATH='/root/HCK-CI/workspace'
-export AUTOHCK_DIR='/root/AutoHCK'
+export REPOS_DIR='/home/<user>/HCK-CI/repos'
+export ISO_PATH='/home/<user>/HCK-CI/iso'
+export IMAGES_PATH='/home/<user>/HCK-CI/images'
+export WORKSPACE_PATH='/home/<user>/HCK-CI/workspace'
+export AUTOHCK_DIR='/home/<user>/AutoHCK'
 bash install.sh --silent
 ```
