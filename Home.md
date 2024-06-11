@@ -8,6 +8,7 @@ The installation process has been tested at the following OSes:
 
 1. Ubuntu 22.04
 2. Fedora 37-39
+3. CentOS Stream 9
 
 ## Pre-requirements
 
