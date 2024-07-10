@@ -44,6 +44,11 @@ To install HCK-CI solution in silent mode:
   1. copy OS images to IMAGES_PATH from an existing agent
   1. *create jenkins node*
 
+## After installation
+
+  1. You must configure AutoHCK and install Windows images before running tests. Please refer to https://github.com/HCK-CI/AutoHCK/wiki/Getting-Started#configuration and https://github.com/HCK-CI/AutoHCK/wiki/Image-Installation
+  1. Run testing by example https://github.com/HCK-CI/AutoHCK/wiki#examples
+
 ## Supported environment variables
 
   + REPOS_DIR - path to repositories directory, contains all dependencies.
